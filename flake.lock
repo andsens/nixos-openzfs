@@ -13,11 +13,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1793220623,
-        "narHash": "sha256-vlv5FuG8moTqr//LNWAHvcMu49tY+/pgmJXSiglJqVE=",
+        "lastModified": 1796172360,
+        "narHash": "sha256-QaFOOm2XDlA7Wss7+lx9/P3BHWQcI6a+REGF6TJ7zWE=",
         "owner": "andsens",
         "repo": "nix-docs",
-        "rev": "b76d12891c9b10a8f324a7b081c7b29bfd10a5f5",
+        "rev": "54f9b5154f7f9f0bb09feb048263ea682f85ed98",
         "type": "github"
       },
       "original": {
