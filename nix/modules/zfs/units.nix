@@ -18,8 +18,7 @@ in
       # Setup zfs-mount-generator
       # https://openzfs.github.io/openzfs-docs/man/master/8/zfs-mount-generator.8.html#EXAMPLES
       # https://github.com/NixOS/nixpkgs/issues/62644#issuecomment-1479523469
-      "zfs-mount-generator" =
-        "${config.boot.zfs.package}/lib/systemd/system-generator/zfs-mount-generator"; # The missing "s" on "system-generator" is a typo in the package
+      "zfs-mount-generator" = "${config.boot.zfs.package}/lib/systemd/system-generators/zfs-mount-generator";
     };
 
     # This is all verbatim translated from https://github.com/openzfs/zfs/tree/6ae99d26924decb5f618b596ec7663e6a26d2e5f/etc/systemd/system
