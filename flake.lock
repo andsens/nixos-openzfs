@@ -42,11 +42,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1795567583,
-        "narHash": "sha256-9h3Xqr+Bs1OyayT39nw049aE6yR2dBU/RrmsPZCGGiU=",
+        "lastModified": 1796801812,
+        "narHash": "sha256-5HkOWIlWT+6VPoSlSUopMTnLyOcSZ4jr43ja6K0sQ/E=",
         "owner": "andsens",
         "repo": "nix-docs",
-        "rev": "a8a45f6131b996c1f87410b8c449eb674fd35ff1",
+        "rev": "1c85646d574401064ec46b056ce9938e76e69dc5",
         "type": "github"
       },
       "original": {
@@ -127,11 +127,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796594936,
-        "narHash": "sha256-UnEGo89eLO28RsrvyMoU4N0Rq6rkHm3ptd74DVZ6MJ0=",
+        "lastModified": 1797459375,
+        "narHash": "sha256-USXgflws2g40q1M0cHd6w/OVNrFKiYNAEge4IcANcdY=",
         "owner": "andsens",
         "repo": "nixos-setup-secrets",
-        "rev": "bfa535f7e6b91a404c824588afc8210877b1b96c",
+        "rev": "fb31177bba168738d73130b8e00d75e2e50981ce",
         "type": "github"
       },
       "original": {
